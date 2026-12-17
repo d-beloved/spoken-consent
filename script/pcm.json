@@ -1,0 +1,17 @@
+{
+  "language": "Pidgin",
+  "reviewed": true,
+  "lines": {
+    "explain": "Hello. We wan keep the tin wey you tell us about how you dey feel, so that health care go better for communities like your own. We no go keep your name or your voice. We no go sell am, and no company go use am build their product. Na people wey una pick from una community go decide who else fit use am. After one year, we go ask you again. You fit say no, and you go still dey enjoy health care. You fit change your mind any time: just say \"remove my data\". You gree?",
+    "check": "Take your own mouth tell us: who go decide who fit use wetin you tell us?",
+    "unclear": "I no too understand. We never save anything. Abeg talk \"I gree\" or \"I no gree\".",
+    "question": "That na good question. We never save anything. I go explain am again, and health worker fit answer any other question before you decide.",
+    "again": "Make I explain am one more time.",
+    "agreed": "Thank you. We don save your answer and your rules.",
+    "refused": "No problem. We no save anything.",
+    "stopped": "Make we stop here. We never save anything. Health worker fit sidon with you talk about am.",
+    "removed": "We don remove your data. We no go share am again.",
+    "nothing": "We no get anything wey we save from you.",
+    "reminder": "We don save your answer. If you wan comot any time, just say \"remove my data\"."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "language": "Yorùbá",
+  "reviewed": true,
+  "lines": {
+    "explain": "Ẹ ǹlẹ́ o. A fẹ́ tọ́jú ohun tí ẹ bá sọ fún wa nípa bí ìlera ara àti ọkàn yín ṣe rí, láti mú ìtọ́jú ìlera dára sí i ní àwọn àdúgbò bíi tiyín. A ò ní tọ́jú orúkọ yín tàbí ohùn yín. A ò ní tà á, ilé-iṣẹ́ kankan kò sì ní lò ó láti ṣe ọjà wọn. Àwọn aṣojú láti àdúgbò yín ni yóò pinnu ẹni tó lè lò ó. Lẹ́yìn ọdún kan, a ó tún béèrè lọ́wọ́ yín. Ẹ lè sọ pé rárá, ẹ ó sì tún rí ìtọ́jú gbà. Ẹ lè yí ọkàn yín padà nígbàkúgbà: ẹ kàn sọ pé, \"Ẹ pa ọ̀rọ̀ mi rẹ́\". Ṣé ẹ gbà?",
+    "check": "Ní ọ̀rọ̀ ara yín, ta ni yóò pinnu ẹni tó lè lo ohun tí ẹ sọ?",
+    "unclear": "Kò yé mi dáadáa. A ò tíì tọ́jú nǹkan kan. Ẹ jọ̀wọ́, ẹ sọ pé \"Mo gbà\" tàbí \"Mi ò gbà\".",
+    "question": "Ìbéèrè tó dára nìyẹn. A ò tíì tọ́jú nǹkan kan. Màá ṣàlàyé lẹ́ẹ̀kan sí i, òṣìṣẹ́ ìlera sì lè dáhùn ohun mìíràn kí ẹ tó pinnu.",
+    "again": "Ẹ jẹ́ kí n ṣàlàyé lẹ́ẹ̀kan sí i.",
+    "agreed": "Ẹ ṣé. A ti tọ́jú ìdáhùn yín àti àwọn ohun tí ẹ fọwọ́ sí.",
+    "refused": "Kò burú. A ò tọ́jú nǹkan kan.",
+    "stopped": "Ẹ jẹ́ ká dúró níbí. A ò tíì tọ́jú nǹkan kan. Òṣìṣẹ́ ìlera lè bá yín sọ̀rọ̀ nípa rẹ̀.",
+    "removed": "A ti pa ọ̀rọ̀ yín rẹ́. A ò ní fún ẹnikẹ́ni mọ́.",
+    "nothing": "A ò ní ọ̀rọ̀ yín kankan ní ìpamọ́.",
+    "reminder": "A ti tọ́jú ìdáhùn yín. Tí ẹ bá fẹ́ kúrò nígbàkúgbà, ẹ sọ pé, \"Ẹ pa ọ̀rọ̀ mi rẹ́\"."
+  }
+}

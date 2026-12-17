@@ -1,0 +1,17 @@
+{
+  "language": "English",
+  "reviewed": true,
+  "lines": {
+    "explain": "Hello. We would like to keep what you tell us about how you have been feeling, to improve health care in communities like yours. We will not keep your name or your voice. It will not be sold, and no company will use it to build its products. People chosen from your community decide who else may use it. After one year, we will ask you again. You can say no and still get care. You can change your mind at any time: just say \"remove my data\". Do you agree?",
+    "check": "In your own words, who decides who can use what you told us?",
+    "unclear": "I'm not sure I understood. Nothing has been saved. Please say \"I agree\" or \"I do not agree\".",
+    "question": "That is a good question. Nothing has been saved. I will explain again, and a health worker can answer anything else before you decide.",
+    "again": "Let me explain once more.",
+    "agreed": "Thank you. We have saved your answer and your rules.",
+    "refused": "That is fine. We have saved nothing.",
+    "stopped": "Let us stop here. Nothing has been saved. A health worker can talk this through with you.",
+    "removed": "We have removed your data. It will not be shared again.",
+    "nothing": "We have nothing saved from you.",
+    "reminder": "Your answer is saved. To leave at any time, say \"remove my data\"."
+  }
+}

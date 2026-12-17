@@ -1,0 +1,26 @@
+{
+  "name": "spoken-consent",
+  "version": "0.1.0",
+  "description": "Proof of concept: people hear how their health data would be used, answer out loud, and take it back by saying so. Made-up data only.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "build": "node --disable-warning=ExperimentalWarning tools/build.ts",
+    "start": "npm run build && node --env-file-if-exists=.env src/server.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "types": "tsc",
+    "aws-key": "bash tools/aws-wake-key.sh",
+    "audio": "uv run tools/make_audio.py"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ec2": "^3.1178.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "5.9"
+  }
+}

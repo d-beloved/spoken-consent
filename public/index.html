@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spoken consent: a proof of concept</title>
+  <meta name="description" content="Proof of concept: consent people can hear, answer out loud and take back. Made-up data only.">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <p class="tag">Proof of concept</p>
+    <h1>Consent you can hear, answer and take back</h1>
+    <p>This shows it can be done without reading or writing. A real version would be designed with the community first. <strong>Every person, record and request here is made up.</strong> Your copy is saved only in this browser, so no other visitor can see it.</p>
+    <button id="reset" class="quiet">Reset the demo</button>
+  </header>
+
+  <main>
+    <section class="person" aria-labelledby="h-person">
+      <div class="talk">
+        <h2 id="h-person">1. The person decides</h2>
+        <p class="about"><strong>For the person whose words these are.</strong> They hear how their words would be used, then say yes or no. Without a clear yes, nothing is kept.</p>
+        <div class="choices">
+          <fieldset><legend>Who is speaking?</legend><div id="people" class="switch"></div></fieldset>
+          <fieldset><legend>Language</legend><div id="languages" class="switch"></div></fieldset>
+        </div>
+        <p id="draft-note" class="note" hidden>This script is a draft. A fluent speaker has not finished checking it.</p>
+        <form id="new-person" hidden>
+          <label for="new-name">Name</label><input id="new-name" autocomplete="off" maxlength="30" placeholder="For example, Sade">
+          <label for="new-note">What they told the health worker</label><textarea id="new-note" rows="3" maxlength="200" placeholder="Write anything you like, but keep it made up. Please don't write about your own health."></textarea>
+          <div class="row"><button>Add this person</button><button type="button" id="cancel-new">Cancel</button></div>
+        </form>
+        <button id="listen" class="primary">Listen</button>
+        <ol id="conversation" aria-live="polite"></ol>
+        <form id="reply" hidden>
+          <button type="button" id="record" class="record" hidden>Record your answer</button>
+          <p id="voice-note" class="note" role="status"></p>
+          <button type="button" id="type-instead" class="link" hidden>Type instead</button>
+          <div id="typing">
+            <label for="typed">Type the answer</label>
+            <div class="row"><input id="typed" autocomplete="off" maxlength="500"><button>Send</button></div>
+          </div>
+        </form>
+        <p id="problem" class="problem" role="alert" hidden></p>
+      </div>
+      <div id="kept" class="kept" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="h-council">
+      <h2 id="h-council">2. The community council decides</h2>
+      <p class="about"><strong>For people chosen by the community to protect it.</strong> Researchers and companies can't take records for themselves. They ask here, and two of the three members must say yes. The council also agrees what the community gets back. It can't overrule a person's own terms.</p>
+      <p class="about">In this demo, you vote for all three members.</p>
+      <div id="requests"></div>
+    </section>
+
+    <section aria-labelledby="h-log">
+      <h2 id="h-log">3. Anyone can read the log</h2>
+      <p class="about"><strong>For the public.</strong> Anyone can check what was decided and why. Nothing here points to a person.</p>
+      <ol id="log"></ol>
+    </section>
+  </main>
+  <footer>
+    <p>An independent proof of concept by <a href="https://www.morayodeji.dev">Ayodeji Moronkeji David</a>. No organisation has reviewed or endorsed it. It is not ready for real people or real health data.</p>
+  </footer>
+</body>
+</html>
