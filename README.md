@@ -4,7 +4,7 @@
 
 People hear how their health data would be used, in **English, Yorùbá or Nigerian Pidgin**, and answer out loud. Later, saying "remove my data" deletes it and calls back every copy already shared. The person speaking never has to read or write.
 
-[Try it](#try-it-in-two-minutes) · [What each part is for](#what-each-part-is-for) · [How it works](#how-it-works) · [Run it yourself](#run-it-yourself) · [Limits](#what-it-doesnt-do-yet)
+**[Open the demo](https://consent.morayodeji.dev)** · [Two-minute walkthrough](#two-minute-walkthrough) · [What each part is for](#what-each-part-is-for) · [How it works](#how-it-works) · [Run it yourself](#run-it-yourself) · [Before real use](#before-real-use)
 
 | 1. Hear it and answer | 2. Your terms stay with it | 3. The community votes | 4. Take it back |
 |---|---|---|---|
@@ -21,7 +21,9 @@ Speaking removes both barriers. This demo shows it can be done in languages peop
 
 And one person's yes isn't the whole story. Health data about a few people can affect everyone around them, so here the community has a say too, and gets something back.
 
-## Try it in two minutes
+## Two-minute walkthrough
+
+Open [consent.morayodeji.dev](https://consent.morayodeji.dev). Use made-up answers only.
 
 1. Choose **Pidgin** or **Yorùbá**, and press **Listen**.
 2. Ask a question first: "Who will see it?" Nothing is saved, and it explains again.
@@ -138,26 +140,9 @@ This runs an open voice model ([OmniVoice](https://huggingface.co/k2-fsa/OmniVoi
 
 </details>
 
-<details>
-<summary><strong>Put it online</strong></summary>
+## Before real use
 
-It's ready for [Vercel](https://vercel.com): import the repository and add the settings from `.env.example`. Voice costs money to run, so add a rate limit on `/api/` in Vercel's firewall. The limit in the code (30 recordings every 10 minutes for each visitor) is counted separately by each running copy of the server.
-
-</details>
-
-## What it doesn't do yet
-
-- **It hasn't been tested with the people it's for.** Young people, people with lived experience and community health workers should change the words, the rules and the council's powers.
-- **The scripts need more checking.** One person, the author, has checked the Yorùbá and the Pidgin.
-- **Speech recognition makes mistakes.** With the real engine, 15 of 16 test phrases led to the right result. The other one, "Abeg comot my data", made it ask again. A computer spoke those phrases, so expect real voices to do worse.
-- **Checking for understanding means looking for keywords.** A real pilot needs a person listening.
-- **It can't prove who is speaking.** Anyone holding the phone could agree or leave for someone else.
-- **It can't force a group to delete its copy.** It shows who must, and takes their word for it.
-- **The council has no logins.** In the demo, you cast all three votes.
-- **It asks one question about everything.** Keeping the recordings themselves, such as to train speech tools, would need its own question.
-- **It isn't ready for real data.** That needs a shared, secured database, and legal, ethics and security reviews.
-
-The code was written with the help of AI tools, directed and checked by the author.
+This demo shows the idea works. A real version would be designed and tested with the community first, with people on hand to help, proper checks of who is speaking, secure storage, and legal and ethics reviews.
 
 ## Licence
 
