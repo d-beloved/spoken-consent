@@ -15,6 +15,23 @@ export function normalise(text: string): string {
     .trim();
 }
 
+/** The Yorùbá recogniser often joins short words: "Ẹpa ọ̀rọ̀ mi rẹ́", "mogbà". This puts the spaces back, so the rules see the words. */
+const JOINED: [RegExp, string][] = [
+  [/\bemaa?(?=(se|pa|yo)?\b)/g, "e ma "], // "ẹmá pa" is "don't delete", so it must never be read as "delete"
+  [/\bmaa?se(?=(pa|yo)?\b)/g, "ma se "],
+  [/\bmaa?(pa|yo)\b/g, "ma $1"],
+  [/\bmaa (?=(se )?(pa|yo)\b)/g, "ma "], // it often writes "má" (don't) as "máa"
+  [/\be ?po (?=oro ?mi ?re\b)/g, "e pa "],
+  [/\be(pa|yo)\b/g, "e $1"],
+  [/\b(pa|yo)(oro|ohun)/g, "$1 $2"],
+  [/\b(oro|ohun)mi/g, "$1 mi"],
+  [/\bmire\b/g, "mi re"],
+  [/\bmi ?o ?gba\b/g, "mi o gba"],
+  [/\bn ?ko ?gba\b/g, "n ko gba"],
+  [/\bmo(ti)?gba\b/g, "mo $1 gba"],
+];
+const separate = (t: string) => JOINED.reduce((s, [joined, apart]) => s.replace(joined, apart), t).replace(/ +/g, " ").trim();
+
 const WITHDRAW = [
   /\b(remove|delete|erase|withdraw|wipe)\b.*\b(my|it|data|everything|answers?|record|information|words)\b/,
   /\bpa\b.*\bre\b/, // "pa ọ̀rọ̀ mi rẹ́"
@@ -48,7 +65,7 @@ const QUESTION = [
 const ASKING_HOW_TO_LEAVE = /\b(can|could|may) i\b|\bi fit\b|\bhow\b|\blater\b|\bse mo le\b/;
 
 export function classify(text: string): Intent {
-  const t = normalise(text);
+  const t = separate(normalise(text));
   if (!t) return "unclear";
 
   const asks = text.includes("?") || QUESTION.some((re) => re.test(t));
@@ -70,7 +87,7 @@ export function classify(text: string): Intent {
 }
 
 const NAMES_THE_COMMUNITY =
-  /\b(community|communities|council|representatives?|neighbou?rs?|our people|our own people|people (wey )?(we|they|you|una|dem) (don )?(choose|chose|chosen|pick|select)|people chosen|we people|people (for|from) (my|our) (area|side|street|village))\b|\b(adugbo|agbegbe|asoju|igbimo|awujo|ara ilu|awon eniyan wa)\b/;
+  /\b(community|communities|council|representatives?|neighbou?rs?|our people|our own people|people (wey )?(we|they|you|una|dem) (don )?(choose|chose|chosen|pick|select)|people chosen|we people|people (for|from) (my|our) (area|side|street|village))\b|\b\w*(adugbo|agbegbe|asoju)|\b(igbimo|awujo|ara ilu|awon eniyan wa)\b/;
 const NAMES_SOMEONE_ELSE =
   /\b(company|companies|government|doctors?|hospital|university|computer|nobody|dont know|do not know|not sure|no (know|sure|sabi))\b|\b(ijoba|ile ise|dokita|ile iwosan|mi o mo|n ko mo)\b/;
 
