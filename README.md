@@ -43,7 +43,7 @@ Every visitor gets different made-up people, saved only in their own browser.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Hear the script] --> B{Answer out loud}
     B -->|No| N[Nothing is saved]
     B -->|Question or doubt| A
