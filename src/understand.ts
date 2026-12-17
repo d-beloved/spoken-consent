@@ -43,14 +43,14 @@ const DONT_WITHDRAW = /\b(dont|do not|never|not) (\w+ )?(remove|delete|erase|wit
 const NO_REMOVE = /\bno\s+(remove|delete|erase|wipe)\b/i;
 
 const REFUSE = [
-  /\b(dont|do not|cant|cannot|can not|wont|will not|would not|wouldnt|never|not|no|nor|know) (\w+ )?(a?gree|accept|consent|want|wan)\b/g, // "I no gree", which speech recognition may write as "I know agree"
+  /\b(dont|do not|cant|cannot|can not|wont|will not|would not|wouldnt|never|not|no|nor|know) (\w+ )?(a?greed?|accept|consent|want|wan)\b/g, // "I no gree", which speech recognition may write as "I know agree"
   /\bi (disagree|refuse|decline)\b/g,
   /\b(no|nope|nah)\b(?! (one|body|wahala|shaking|understand|hear|sure|know|sabi))/g, // "I no understand" is doubt, not a refusal
   /\b(mi|n|emi|a|awa) (o|ko) (ni |ti |tii )?(gba|fe|fara mo)\b/g, // "mi ò gbà", "n kò fẹ́"
   /\bko (gba|fe)\b/g,
   /\brara\b/g,
 ];
-const AGREE = /\b(yes|i agree|i do agree|i accept|i consent|i (don |dey )?gree)\b|\b(mo|a) (ti )?(gba|fara mo)\b|\bbee ?ni\b/;
+const AGREE = /^\W*agreed\W*$|\b(yes|i agree|i do agree|i accept|i consent|i (don |dey )?gree)\b|\b(mo|a) (ti )?(gba|fara mo)\b|\bbee ?ni\b/;
 
 /** Doubt or a condition. "Yes, but don't sell it" needs a person to talk it through, not a saved yes. */
 const HEDGE =

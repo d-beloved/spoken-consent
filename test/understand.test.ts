@@ -3,9 +3,9 @@ import { test } from "node:test";
 import { classify, understood, type Intent } from "../src/understand.ts";
 
 const cases: Record<Intent, string[]> = {
-  agree: ["Yes", "I agree.", "Yes, I agree", "Mo gbà", "Bẹ́ẹ̀ni, mo gbà", "mo ti gba o", "Mogbà", "Bẹ́ẹ̀ ni", "I gree", "Yes, I gree", "I don gree", "No wahala, I gree"],
+  agree: ["Yes", "agreed.", "I agree.", "Yes, I agree", "Mo gbà", "Bẹ́ẹ̀ni, mo gbà", "mo ti gba o", "Mogbà", "Bẹ́ẹ̀ ni", "I gree", "Yes, I gree", "I don gree", "No wahala, I gree"],
   refuse: [
-    "No", "I do not agree", "I don't agree.", "No, I don't want that", "I can't agree to this", "I disagree",
+    "No", "not agreed", "I never agreed", "I do not agree", "I don't agree.", "No, I don't want that", "I can't agree to this", "I disagree",
     "Mi ò gbà", "Rárá", "Rárá, mi ò fẹ́", "n kò gbà", "mi o gba", "Miògbà", "mi ògbà", "No, why would I?",
     "I no gree", "I nor gree", "I know agree", "I no agree", "I no want", "No, I no wan do am", "I never gree",
   ],

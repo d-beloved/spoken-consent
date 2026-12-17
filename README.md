@@ -4,6 +4,8 @@
 
 People hear how their health data would be used, in **English, Yorùbá or Nigerian Pidgin**, and answer out loud. Later, saying "remove my data" deletes it and calls back every copy already shared. The person speaking never has to read or write.
 
+Meant for young people, people with lived experience of mental health challenges, and community health workers in Nigeria.
+
 **[Open the demo](https://consent.morayodeji.dev)** · [Two-minute walkthrough](#two-minute-walkthrough) · [What each part is for](#what-each-part-is-for) · [How it works](#how-it-works) · [Run it yourself](#run-it-yourself) · [Before real use](#before-real-use)
 
 | 1. Hear it and answer | 2. Your terms stay with it | 3. The community votes | 4. Take it back |
